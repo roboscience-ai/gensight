@@ -123,7 +123,7 @@ depth, respectively.
 ## Citation
 
 ```bibtex
-@misc{feng2026seeingimaginingoneunified,
+@misc{feng2026gensightunifiedvideogeneration,
       title={GenSight: Unified Video Generation and 4D Perception for Embodied World Modeling},
       author={Haitang Feng and Zhuoman Liu and Zhennan Wang and Sheng Wang and Juelin Li and Chengzhi Zhao and Hexiang Wei and Lin Shao},
       year={2026},
